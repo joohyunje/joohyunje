@@ -5,7 +5,7 @@
 💡 다양한 임베디드 프로젝트를 직접 설계하고 구현하며 경험을 쌓고 있습니다.  
 
 ---
-🔧 Tech stack: Embedded Linux, Firmware, Backend, Frontend
+🔧 Tech stack: Embedded Linux, Firmware, Backend, Frontend    
 📫 How to reach me: [joohj8677@naver.com](mailto:joohj8677@naver.com)   
 
 ## 🧠 주요 프로젝트
