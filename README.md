@@ -15,6 +15,10 @@
 | [MotorControl](https://github.com/joohyunje/Project-MotorControl) | PWM으로 모터제어와 LED제어 | C, STM32, PWM | 
 
 ---
+### 📚 실습 기록
+- [Practice-Firmware](https://github.com/joohyunje/Practice-Firmware) — Cortex-M 펌웨어 실습
+- [coding-test](https://github.com/joohyunje/coding-test) — 백준 C 풀이 (백준허브 자동 기록)
+- [Practice-Linux](https://github.com/joohyunje/Practice-Linux) — Linux 실습
 
 ## 🛠 기술 스택
 
