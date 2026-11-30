@@ -10,8 +10,9 @@
 
 ## 🧠 주요 프로젝트
 
-- 🚗 **[ ]**:  
-**🏅**  
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [MotorControl](https://github.com/joohyunje/Project-MotorControl) | PWM으로 모터제어와 LED제어 | C, STM32, PWM | 
 
 ---
 
