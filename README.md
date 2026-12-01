@@ -43,7 +43,7 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joohyunje&show_icons=true&theme=tokyonight&hide_rank=false&rank_icon=default&include_all_commits=true) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joohyunje&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joohyunje&show_icons=true&theme=tokyonight&hide_rank=false&rank_icon=default&include_all_commits=true)  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joohyunje&layout=compact&theme=tokyonight)
 
 
 📫 궁금한 점이 있다면 언제든지 연락 주세요!
