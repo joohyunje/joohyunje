@@ -19,6 +19,7 @@
 - [Practice-Firmware](https://github.com/joohyunje/Practice-Firmware) — Cortex-M 펌웨어 실습
 - [coding-test](https://github.com/joohyunje/coding-test) — 백준 C 풀이 (백준허브 자동 기록)
 - [Practice-Linux](https://github.com/joohyunje/Practice-Linux) — Linux 실습
+- [Practice-Linux-Notes](https://github.com/joohyunje/Practice-Linux-Notes) — Linux 정리
 
 ## 🛠 기술 스택
 
